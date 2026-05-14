@@ -1,0 +1,117 @@
+{
+  "project_name": "Nandi Agro",
+  "domain": "Agriculture E-commerce",
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "core_principles": [
+    "Trust & Nature: Emphasize earthy, organic tones to build trust with farmers.",
+    "Content is King: Ensure product images and information take center stage.",
+    "Bento Grids: Use asymmetric grids for featured categories and seasonal offers.",
+    "Generous Spacing: Large paddings (p-8, p-12) for a breathable, modern layout."
+  ],
+  "colors": {
+    "background": "#FDFBF7",
+    "surface": "#FFFFFF",
+    "primary": "#15803D",
+    "primary_hover": "#166534",
+    "secondary": "#D1FAE5",
+    "secondary_hover": "#A7F3D0",
+    "accent": "#991B1B",
+    "text_primary": "#1C1917",
+    "text_secondary": "#57534E",
+    "border": "#E7E5E4",
+    "glass_background": "rgba(255, 255, 255, 0.7)",
+    "glass_border": "rgba(255, 255, 255, 0.4)"
+  },
+  "typography": {
+    "headings": "Outfit",
+    "body": "Manrope",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "h4": "text-lg sm:text-xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section": "py-16 sm:py-24",
+    "card_padding": "p-6 sm:p-8",
+    "border_radius": "rounded-2xl sm:rounded-3xl",
+    "grid_bento": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6 sm:gap-8",
+    "grid_ecommerce": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8"
+  },
+  "surfaces": {
+    "header": "Crystal Glass - backdrop-blur-xl bg-white/70 border-b border-white/40 shadow-sm",
+    "cards": "Solid surface - bg-white rounded-3xl border border-stone-200 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300",
+    "footer": "Solid dark background - bg-stone-900 text-white py-20"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-green-700 text-white hover:bg-green-800 rounded-full px-6 py-3 font-medium transition-colors",
+      "secondary": "bg-green-100 text-green-800 hover:bg-green-200 rounded-full px-6 py-3 font-medium transition-colors",
+      "outline": "border-2 border-green-700 text-green-700 hover:bg-green-50 rounded-full px-6 py-3 font-medium transition-colors"
+    },
+    "inputs": "Shadcn input - custom rounded-xl border-stone-200 focus:ring-2 focus:ring-green-500 focus:border-green-500",
+    "badges": "rounded-full px-3 py-1 text-xs font-semibold bg-green-100 text-green-800"
+  },
+  "animation": {
+    "library": "framer-motion",
+    "hover_effects": "Transform -translate-y-1 and shadow-lg for cards.",
+    "page_transitions": "Fade in with slight upward motion (y: 20 to 0).",
+    "staggered_lists": "Use staggerChildren for product grids and category lists."
+  },
+  "icons_and_assets": {
+    "library": "lucide-react",
+    "installation_command": "npm install lucide-react framer-motion"
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxsdXNoJTIwZ3JlZW4lMjBmYXJtJTIwY3JvcCUyMGxhbmRzY2FwZSUyMHN1bnxlbnwwfHx8fDE3Nzg3NjcyNDN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Lush green farm crop landscape",
+      "usage": "Hero section background with black/30 overlay"
+    },
+    "logo": {
+      "url": "https://images.unsplash.com/photo-1707061229292-ad11decf3eea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZ3JlZW4lMjBsZWFmJTIwbG9nbyUyMGRlc2lnbnxlbnwwfHx8fDE3Nzg3NjcyNzB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Minimalist green leaf logo placeholder",
+      "usage": "Header and footer logo area"
+    },
+    "category_organic": {
+      "url": "https://images.unsplash.com/photo-1763844599737-be3850c60cea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxvcmdhbmljJTIwZmFybWluZyUyMHNvaWwlMjBoYW5kc3xlbnwwfHx8fDE3Nzg3NjcyNDR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Hands planting seeds in organic soil",
+      "usage": "Category card for Organic Fertilizers / Seeds"
+    },
+    "category_tools": {
+      "url": "https://images.unsplash.com/photo-1526381805515-3fec2d69e7cc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwzfHxhZ3JpY3VsdHVyZSUyMGdhcmRlbmluZyUyMHRvb2xzJTIwY3JvcHN8ZW58MHx8fHwxNzc4NzY3MjQ0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Handheld gardening tools",
+      "usage": "Category card for Gardening Tools"
+    },
+    "product_seeds": {
+      "url": "https://images.unsplash.com/photo-1600841784377-45b805f54d34?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxzZWVkcyUyMGZhcm1pbmclMjBpc29sYXRlZHxlbnwwfHx8fDE3Nzg3NjcyNjl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Brown beans representing seeds",
+      "usage": "Placeholder product image for Seeds"
+    },
+    "generic_farm": {
+      "url": "https://images.unsplash.com/photo-1529923123842-3310dfdc0b10?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwyfHxsdXNoJTIwZ3JlZW4lMjBmYXJtJTIwY3JvcCUyMGxhbmRzY2FwZSUyMHN1bnxlbnwwfHx8fDE3Nzg3NjcyNDN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Green field during daytime",
+      "usage": "About Us section or Seasonal Offers banner background"
+    }
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "Build standard React.js app. Do not use Next.js.",
+    "Use Tailwind CSS for styling.",
+    "Implement fully responsive layouts (mobile-first).",
+    "Integrate Shadcn UI primitives for complex components (Dialog, Select, Tabs, Toast).",
+    "Use Framer Motion for scroll animations and interactions.",
+    "Follow the defined Organic & Earthy archetype colors strictly. Avoid generic blue SaaS colors.",
+    "Ensure high contrast and readability.",
+    "Include a floating WhatsApp contact button and AI Chatbot widget.",
+    "Implement mock payment functionality (COD/UPI/Card) for Checkout.",
+    "The Hero image needs an overlay (e.g., bg-black/40) so the white text 'Empowering Farmers...' is legible."
+  ]
+}
